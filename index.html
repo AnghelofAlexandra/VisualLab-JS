@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>VisualLab</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="./style.css">
+    </head>
+
+    <body>
+        <div class = "main">
+            <div class = "load-area">
+                <canvas class = "image-canvas">
+                    Your browser does not support the canvas element
+                </canvas>
+
+                <div class = "import-area">
+                    <div class = "drag-drop">
+                        Drag files to import
+                    </div>
+
+                    <input type="file" accept="image/*" class = "import-btn">
+
+                    <button class = "download-btn">download</button>
+                </div>
+            </div>
+
+            <div class = "edit-area">
+                <div class = "pixel-info">
+                    <div class = "info-field">
+                        <span>R</span></span><input type = "text" readonly = true placeholder="Red pixels">
+                    </div>
+                    
+                    <div class = "info-field">
+                        <span>G</span></span><input type = "text" readonly = true placeholder="Green pixels">
+                    </div>
+
+                    <div class = "info-field">
+                        <span>B</span></span><input type = "text" readonly = true placeholder="Blue pixels">
+                    </div>
+                </div>
+
+                <div class = "graphs">
+                    <canvas class = "histogram-canvas">
+                        Your browser does not support the canvas element
+                    </canvas>
+
+                    <div class = "rgb-intensity-chart">
+                        
+                    </div>
+                </div>
+
+                <div class = "filters">
+                    <button type = "button" data-effect = "normal" class = "filter-btn">normal</button>
+                    <button type = "button" data-effect = "sepia" class = "filter-btn">sepia</button>
+                    <button type = "button" data-effect = "negative" class = "filter-btn">negative</button>
+                </div>
+            </div>
+        </div>
+
+        <script src = "./script.js" type = "module">
+            
+        </script>
+    </body>
+</html>
